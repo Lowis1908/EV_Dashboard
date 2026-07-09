@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "E-Auto Dashboard Europa",
+    "focusCountry": "Deutschland",
+    "latestYear": 2025,
+    "rawDataLabel": "ev_daten_europa.xlsx + öffentlich recherchierte Werte 2024/2025",
+    "processedDataLabel": "ev_daten.json",
+    "dataSources": [
+      "ACEA / Best-Selling-Cars: BEV-Neuzulassungen und Marktanteile 2024/2025",
+      "IEA Global EV Outlook 2026: öffentliche Ladepunkte 2024/2025",
+      "EAFO: Länderberichte Niederlande, Frankreich, Schweden, Norwegen",
+      "Bundesnetzagentur / e-mobil BW: deutsche Ladeinfrastruktur",
+      "KBA / nationale Zulassungsstatistiken als Primärkontext"
+    ]
+  },
+  "hero": {
+    "label": "Interaktives Dashboard · Datenstand 2025",
+    "title": "Deutschland\nim Vergleich",
+    "text": "Aufholjagd oder Vorreiter? Eine datengetriebene Analyse der Elektromobilität in Europa.",
+    "buttonText": "Zum Dashboard ↓",
+    "backgroundImage": "assets/header.jpg"
+  },
+  "story": {
+    "backgroundImage": "assets/autobahn.jpg",
+    "text": "Zwischen 2019 und 2025 ist der europäische BEV-Markt deutlich gewachsen, gleichzeitig zeigen sich starke Unterschiede zwischen den Ländern. Norwegen erreicht 2025 mit 95,9 % BEV-Anteil nahezu vollständige Elektrifizierung bei Neuzulassungen. Deutschland ist nach Stückzahlen der größte BEV-Markt Europas, liegt mit 19,1 % Marktanteil aber weiterhin deutlich hinter Norwegen, den Niederlanden und Schweden."
+  },
+  "sections": {
+    "quotes": "Persönliche Mobilitätserfahrungen",
+    "kpis": "Kennzahlen 2025",
+    "map": "Europakarte · Choropleth nach Metrik",
+    "filters": "Filter",
+    "charts": "Diagramme"
+  },
+  "quotes": [
+    {
+      "name": "Lena M.",
+      "location": "München",
+      "role": "E-Auto-Fahrerin seit 2021",
+      "image": "assets/lena.jpg",
+      "text": "Seit ich auf ein E-Auto umgestiegen bin, denke ich anders über Mobilität nach. Das Laden zuhause ist Routine geworden – fast wie das Handy aufladen."
+    },
+    {
+      "name": "Erik H.",
+      "location": "Oslo",
+      "role": "E-Auto-Fahrer seit 2018",
+      "image": "assets/eric.svg",
+      "text": "In Norwegen ist das E-Auto längst normal. Die Infrastruktur ist überall – auf dem Land genauso wie in der Stadt."
+    }
+  ],
+  "countries": {
+    "Deutschland": {
+      "color": "#009933",
+      "coordinates": [
+        51.1657,
+        10.4515
+      ],
+      "iso": "DEU"
+    },
+    "Norwegen": {
+      "color": "#003087",
+      "coordinates": [
+        60.472,
+        8.4689
+      ],
+      "iso": "NOR"
+    },
+    "Frankreich": {
+      "color": "#ED2939",
+      "coordinates": [
+        46.2276,
+        2.2137
+      ],
+      "iso": "FRA"
+    },
+    "Niederlande": {
+      "color": "#FF6600",
+      "coordinates": [
+        52.1326,
+        5.2913
+      ],
+      "iso": "NLD"
+    },
+    "Schweden": {
+      "color": "#006AA7",
+      "coordinates": [
+        60.1282,
+        18.6435
+      ],
+      "iso": "SWE"
+    }
+  },
+  "metrics": [
+    {
+      "key": "anteil_ev_prozent",
+      "label": "BEV-Anteil (%)",
+      "unit": "%",
+      "radiusFactor": 1200,
+      "minimumRadius": 80000,
+      "legendHint": "Anteil batterieelektrischer Pkw an allen Pkw-Neuzulassungen"
+    },
+    {
+      "key": "ladepunkte",
+      "label": "Öffentliche Ladepunkte",
+      "unit": "",
+      "radiusFactor": 0.8,
+      "minimumRadius": 80000,
+      "legendHint": "öffentlich zugängliche Ladepunkte"
+    },
+    {
+      "key": "neuzulassungen_ev",
+      "label": "BEV-Neuzulassungen",
+      "unit": "",
+      "radiusFactor": 0.15,
+      "minimumRadius": 80000,
+      "legendHint": "neue batterieelektrische Pkw-Zulassungen"
+    }
+  ],
+  "filters": {
+    "countriesLabel": "Länder",
+    "displayLabel": "Anzeige",
+    "displayOptions": [
+      {
+        "value": "actual",
+        "label": "Nur Echtdaten",
+        "default": true
+      },
+      {
+        "value": "forecast",
+        "label": "Echtdaten + Prognose"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "registrations",
+      "title": "Neuzulassungen E-Autos bis 2025",
+      "type": "line",
+      "dataKey": "neuzulassungen_ev",
+      "yLabel": "Neuzulassungen",
+      "forecastToggle": true,
+      "fill": false
+    },
+    {
+      "id": "evShare",
+      "title": "BEV-Anteil an Neuzulassungen (%) bis 2025",
+      "type": "line",
+      "dataKey": "anteil_ev_prozent",
+      "yLabel": "Anteil (%)",
+      "fill": true
+    },
+    {
+      "id": "chargingPoints",
+      "title": "Öffentliche Ladepunkte bis 2025",
+      "type": "bar",
+      "dataKey": "ladepunkte",
+      "yLabel": "Ladepunkte"
+    },
+    {
+      "id": "forecast",
+      "title": "Trendfortschreibung ab 2026",
+      "type": "line",
+      "dataKey": "neuzulassungen_ev",
+      "yLabel": "Neuzulassungen",
+      "alwaysForecast": true,
+      "fill": false
+    }
+  ],
+  "forecast": {
+    "years": [
+      2026,
+      2027,
+      2028,
+      2029
+    ],
+    "methodLabel": "lineare Trendfortschreibung ab Datenstand 2025"
+  }
+}

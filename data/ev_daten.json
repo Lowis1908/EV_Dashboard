@@ -1,0 +1,352 @@
+[
+  {
+    "land": "Deutschland",
+    "iso": "DEU",
+    "jahr": 2019,
+    "neuzulassungen_ev": 63281,
+    "bestand_ev": 136617,
+    "ladepunkte": 27730,
+    "bevoelkerung_mio": 83.2,
+    "anteil_ev_prozent": 1.8
+  },
+  {
+    "land": "Deutschland",
+    "iso": "DEU",
+    "jahr": 2020,
+    "neuzulassungen_ev": 194163,
+    "bestand_ev": 309086,
+    "ladepunkte": 44015,
+    "bevoelkerung_mio": 83.2,
+    "anteil_ev_prozent": 6.6
+  },
+  {
+    "land": "Deutschland",
+    "iso": "DEU",
+    "jahr": 2021,
+    "neuzulassungen_ev": 355961,
+    "bestand_ev": 618460,
+    "ladepunkte": 57023,
+    "bevoelkerung_mio": 83.2,
+    "anteil_ev_prozent": 13.6
+  },
+  {
+    "land": "Deutschland",
+    "iso": "DEU",
+    "jahr": 2022,
+    "neuzulassungen_ev": 470559,
+    "bestand_ev": 1007519,
+    "ladepunkte": 70879,
+    "bevoelkerung_mio": 83.2,
+    "anteil_ev_prozent": 17.8
+  },
+  {
+    "land": "Deutschland",
+    "iso": "DEU",
+    "jahr": 2023,
+    "neuzulassungen_ev": 524219,
+    "bestand_ev": 1564834,
+    "ladepunkte": 119812,
+    "bevoelkerung_mio": 83.2,
+    "anteil_ev_prozent": 18.4
+  },
+  {
+    "land": "Deutschland",
+    "iso": "DEU",
+    "jahr": 2024,
+    "neuzulassungen_ev": 380609,
+    "bestand_ev": null,
+    "ladepunkte": 160000,
+    "bevoelkerung_mio": 83.2,
+    "anteil_ev_prozent": 13.5
+  },
+  {
+    "land": "Deutschland",
+    "iso": "DEU",
+    "jahr": 2025,
+    "neuzulassungen_ev": 545142,
+    "bestand_ev": null,
+    "ladepunkte": 196000,
+    "bevoelkerung_mio": 83.2,
+    "anteil_ev_prozent": 19.1
+  },
+  {
+    "land": "Frankreich",
+    "iso": "FRA",
+    "jahr": 2019,
+    "neuzulassungen_ev": 42167,
+    "bestand_ev": 207477,
+    "ladepunkte": 28000,
+    "bevoelkerung_mio": 67.4,
+    "anteil_ev_prozent": 2.8
+  },
+  {
+    "land": "Frankreich",
+    "iso": "FRA",
+    "jahr": 2020,
+    "neuzulassungen_ev": 110916,
+    "bestand_ev": 318480,
+    "ladepunkte": 41000,
+    "bevoelkerung_mio": 67.4,
+    "anteil_ev_prozent": 6.7
+  },
+  {
+    "land": "Frankreich",
+    "iso": "FRA",
+    "jahr": 2021,
+    "neuzulassungen_ev": 162172,
+    "bestand_ev": 481220,
+    "ladepunkte": 55000,
+    "bevoelkerung_mio": 67.4,
+    "anteil_ev_prozent": 9.8
+  },
+  {
+    "land": "Frankreich",
+    "iso": "FRA",
+    "jahr": 2022,
+    "neuzulassungen_ev": 203384,
+    "bestand_ev": 694000,
+    "ladepunkte": 77000,
+    "bevoelkerung_mio": 67.4,
+    "anteil_ev_prozent": 13.0
+  },
+  {
+    "land": "Frankreich",
+    "iso": "FRA",
+    "jahr": 2023,
+    "neuzulassungen_ev": 292958,
+    "bestand_ev": 1000000,
+    "ladepunkte": 115000,
+    "bevoelkerung_mio": 67.4,
+    "anteil_ev_prozent": 16.8
+  },
+  {
+    "land": "Frankreich",
+    "iso": "FRA",
+    "jahr": 2024,
+    "neuzulassungen_ev": 290614,
+    "bestand_ev": null,
+    "ladepunkte": 155000,
+    "bevoelkerung_mio": 68.0,
+    "anteil_ev_prozent": 16.9
+  },
+  {
+    "land": "Frankreich",
+    "iso": "FRA",
+    "jahr": 2025,
+    "neuzulassungen_ev": 326922,
+    "bestand_ev": null,
+    "ladepunkte": 185000,
+    "bevoelkerung_mio": 68.0,
+    "anteil_ev_prozent": 20.0
+  },
+  {
+    "land": "Niederlande",
+    "iso": "NLD",
+    "jahr": 2019,
+    "neuzulassungen_ev": 67118,
+    "bestand_ev": 219106,
+    "ladepunkte": 59000,
+    "bevoelkerung_mio": 17.4,
+    "anteil_ev_prozent": 15.8
+  },
+  {
+    "land": "Niederlande",
+    "iso": "NLD",
+    "jahr": 2020,
+    "neuzulassungen_ev": 73648,
+    "bestand_ev": 296258,
+    "ladepunkte": 72000,
+    "bevoelkerung_mio": 17.4,
+    "anteil_ev_prozent": 24.2
+  },
+  {
+    "land": "Niederlande",
+    "iso": "NLD",
+    "jahr": 2021,
+    "neuzulassungen_ev": 119103,
+    "bestand_ev": 414000,
+    "ladepunkte": 88000,
+    "bevoelkerung_mio": 17.4,
+    "anteil_ev_prozent": 30.1
+  },
+  {
+    "land": "Niederlande",
+    "iso": "NLD",
+    "jahr": 2022,
+    "neuzulassungen_ev": 103662,
+    "bestand_ev": 525000,
+    "ladepunkte": 106000,
+    "bevoelkerung_mio": 17.4,
+    "anteil_ev_prozent": 35.0
+  },
+  {
+    "land": "Niederlande",
+    "iso": "NLD",
+    "jahr": 2023,
+    "neuzulassungen_ev": 99418,
+    "bestand_ev": 630000,
+    "ladepunkte": 125000,
+    "bevoelkerung_mio": 17.4,
+    "anteil_ev_prozent": 30.5
+  },
+  {
+    "land": "Niederlande",
+    "iso": "NLD",
+    "jahr": 2024,
+    "neuzulassungen_ev": 132166,
+    "bestand_ev": null,
+    "ladepunkte": 184000,
+    "bevoelkerung_mio": 17.9,
+    "anteil_ev_prozent": 34.7
+  },
+  {
+    "land": "Niederlande",
+    "iso": "NLD",
+    "jahr": 2025,
+    "neuzulassungen_ev": 156139,
+    "bestand_ev": null,
+    "ladepunkte": 210000,
+    "bevoelkerung_mio": 17.9,
+    "anteil_ev_prozent": 40.2
+  },
+  {
+    "land": "Norwegen",
+    "iso": "NOR",
+    "jahr": 2019,
+    "neuzulassungen_ev": 79626,
+    "bestand_ev": 295729,
+    "ladepunkte": 17000,
+    "bevoelkerung_mio": 5.4,
+    "anteil_ev_prozent": 56.1
+  },
+  {
+    "land": "Norwegen",
+    "iso": "NOR",
+    "jahr": 2020,
+    "neuzulassungen_ev": 76804,
+    "bestand_ev": 372669,
+    "ladepunkte": 19000,
+    "bevoelkerung_mio": 5.4,
+    "anteil_ev_prozent": 54.3
+  },
+  {
+    "land": "Norwegen",
+    "iso": "NOR",
+    "jahr": 2021,
+    "neuzulassungen_ev": 113065,
+    "bestand_ev": 469890,
+    "ladepunkte": 22000,
+    "bevoelkerung_mio": 5.4,
+    "anteil_ev_prozent": 64.7
+  },
+  {
+    "land": "Norwegen",
+    "iso": "NOR",
+    "jahr": 2022,
+    "neuzulassungen_ev": 138263,
+    "bestand_ev": 600000,
+    "ladepunkte": 26000,
+    "bevoelkerung_mio": 5.4,
+    "anteil_ev_prozent": 79.3
+  },
+  {
+    "land": "Norwegen",
+    "iso": "NOR",
+    "jahr": 2023,
+    "neuzulassungen_ev": 133870,
+    "bestand_ev": 720000,
+    "ladepunkte": 30000,
+    "bevoelkerung_mio": 5.4,
+    "anteil_ev_prozent": 82.4
+  },
+  {
+    "land": "Norwegen",
+    "iso": "NOR",
+    "jahr": 2024,
+    "neuzulassungen_ev": 114396,
+    "bestand_ev": null,
+    "ladepunkte": 31500,
+    "bevoelkerung_mio": 5.5,
+    "anteil_ev_prozent": 88.9
+  },
+  {
+    "land": "Norwegen",
+    "iso": "NOR",
+    "jahr": 2025,
+    "neuzulassungen_ev": 172231,
+    "bestand_ev": null,
+    "ladepunkte": 34091,
+    "bevoelkerung_mio": 5.5,
+    "anteil_ev_prozent": 95.9
+  },
+  {
+    "land": "Schweden",
+    "iso": "SWE",
+    "jahr": 2019,
+    "neuzulassungen_ev": 27101,
+    "bestand_ev": 84900,
+    "ladepunkte": 14000,
+    "bevoelkerung_mio": 10.4,
+    "anteil_ev_prozent": 28.7
+  },
+  {
+    "land": "Schweden",
+    "iso": "SWE",
+    "jahr": 2020,
+    "neuzulassungen_ev": 56026,
+    "bestand_ev": 139672,
+    "ladepunkte": 18000,
+    "bevoelkerung_mio": 10.4,
+    "anteil_ev_prozent": 32.2
+  },
+  {
+    "land": "Schweden",
+    "iso": "SWE",
+    "jahr": 2021,
+    "neuzulassungen_ev": 100508,
+    "bestand_ev": 225000,
+    "ladepunkte": 25000,
+    "bevoelkerung_mio": 10.4,
+    "anteil_ev_prozent": 45.3
+  },
+  {
+    "land": "Schweden",
+    "iso": "SWE",
+    "jahr": 2022,
+    "neuzulassungen_ev": 127590,
+    "bestand_ev": 340000,
+    "ladepunkte": 33000,
+    "bevoelkerung_mio": 10.4,
+    "anteil_ev_prozent": 56.1
+  },
+  {
+    "land": "Schweden",
+    "iso": "SWE",
+    "jahr": 2023,
+    "neuzulassungen_ev": 135236,
+    "bestand_ev": 460000,
+    "ladepunkte": 40000,
+    "bevoelkerung_mio": 10.4,
+    "anteil_ev_prozent": 59.1
+  },
+  {
+    "land": "Schweden",
+    "iso": "SWE",
+    "jahr": 2024,
+    "neuzulassungen_ev": 94333,
+    "bestand_ev": null,
+    "ladepunkte": 42129,
+    "bevoelkerung_mio": 10.6,
+    "anteil_ev_prozent": 35.0
+  },
+  {
+    "land": "Schweden",
+    "iso": "SWE",
+    "jahr": 2025,
+    "neuzulassungen_ev": 99723,
+    "bestand_ev": null,
+    "ladepunkte": 58138,
+    "bevoelkerung_mio": 10.6,
+    "anteil_ev_prozent": 36.5
+  }
+]

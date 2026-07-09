@@ -1,0 +1,6 @@
+{
+  "methodik": "Die Visualisierung nutzt BEV-Werte, also batterieelektrische Pkw. Plug-in-Hybride werden nicht in die EV-Anteile eingerechnet, damit die Länder vergleichbar bleiben.",
+  "registrierungen_2024_2025": "BEV-Neuzulassungen und BEV-Anteile für 2024/2025 wurden aus ACEA-basierten Tabellen übernommen. Für 2024 wurde der Anteil teilweise aus BEV-Neuzulassungen / Gesamtmarkt berechnet.",
+  "ladepunkte": "Öffentliche Ladepunkte stammen aus IEA Global EV Outlook 2026, EAFO-Länderberichten und ergänzenden nationalen Veröffentlichungen. Für Schweden 2024 wurde der Wert aus dem EAFO-Wachstum 2025 rückgerechnet. Für Norwegen 2025 liegt ein belastbarer Wert für Mai 2025 vor; 2024 wurde konservativ aus dem vorhandenen 2023-Wert und gemeldeter langsamer Infrastrukturentwicklung abgeleitet.",
+  "hinweis": "Die Kennzahlen 2025 im Dashboard beziehen sich auf den aktuellsten vollständig verfügbaren Jahresstand bzw. auf den im Quellenhinweis angegebenen 2025-Messzeitpunkt."
+}

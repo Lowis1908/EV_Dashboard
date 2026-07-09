@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Auto Dashboard Europa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" defer></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+    <script src="js/config.js" defer></script>
+    <script src="js/utils.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/charts.js" defer></script>
+    <script src="js/map.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-label" id="hero-label"></div>
+            <h1 id="hero-title"></h1>
+            <p id="hero-text"></p>
+            <button class="hero-btn" id="hero-button" type="button"></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="story-section" id="story-section">
+            <div class="story-overlay"></div>
+            <div class="story-content">
+                <p id="story-text"></p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="quotes-title">
+            <h2 class="section-title" id="quotes-title"></h2>
+            <div class="quotes-grid" id="quotes-grid"></div>
+        </section>
+
+        <section id="dashboard" class="dashboard-section">
+            <div class="section section-dashboard">
+                <div class="centered" id="source-badge"></div>
+                <div id="loading" class="loading">Daten werden geladen...</div>
+
+                <div id="content" class="hidden">
+                    <h2 class="section-title" id="kpi-title"></h2>
+                    <div class="kpi-grid" id="kpi-grid"></div>
+
+                    <h2 class="section-title" id="map-title"></h2>
+                    <div class="karte-card">
+                        <div class="karte-controls">
+                            <div class="slider-wrap">
+                                <label for="year-slider">Jahr: <span id="year-label"></span></label>
+                                <input type="range" id="year-slider" step="1">
+                                <div class="slider-labels" id="year-labels"></div>
+                            </div>
+
+                            <div class="metric-control">
+                                <div class="filter-label">Metrik</div>
+                                <div class="metrik-btns" id="metric-buttons"></div>
+                            </div>
+                        </div>
+                        <div id="map"></div>
+                    </div>
+
+                    <h2 class="section-title" id="filter-title"></h2>
+                    <div class="filter-card">
+                        <div class="filter-row">
+                            <div class="filter-group">
+                                <div class="filter-label" id="country-filter-label"></div>
+                                <div class="checkbox-group" id="country-checkboxes"></div>
+                            </div>
+                            <div class="filter-group">
+                                <div class="filter-label" id="display-filter-label"></div>
+                                <div class="radio-group" id="display-options"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title" id="charts-title"></h2>
+                    <div class="charts-grid" id="charts-grid"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer"></footer>
+</body>
+</html>
