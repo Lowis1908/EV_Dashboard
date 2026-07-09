@@ -3,7 +3,7 @@
     "title": "E-Auto Dashboard Europa",
     "focusCountry": "Deutschland",
     "latestYear": 2025,
-    "rawDataLabel": "ev_daten_europa.xlsx + öffentlich recherchierte Werte 2024/2025",
+    "rawDataLabel": "ev_daten_europa.xlsx",
     "processedDataLabel": "ev_daten.json",
     "dataSources": [
       "ACEA / Best-Selling-Cars: BEV-Neuzulassungen und Marktanteile 2024/2025",
