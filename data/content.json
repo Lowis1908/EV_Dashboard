@@ -14,7 +14,7 @@
     ]
   },
   "hero": {
-    "label": "Interaktives Dashboard · Datenstand 2025",
+    "label": "Interaktives Dashboard 2025",
     "title": "Deutschland\nim Vergleich",
     "text": "Aufholjagd oder Vorreiter? Eine datengetriebene Analyse der Elektromobilität in Europa.",
     "buttonText": "Zum Dashboard ↓",
@@ -43,7 +43,7 @@
       "name": "Erik H.",
       "location": "Oslo",
       "role": "E-Auto-Fahrer seit 2018",
-      "image": "assets/eric.svg",
+      "image": "assets/eric.jpg",
       "text": "In Norwegen ist das E-Auto längst normal. Die Infrastruktur ist überall – auf dem Land genauso wie in der Stadt."
     }
   ],
@@ -157,7 +157,7 @@
     },
     {
       "id": "forecast",
-      "title": "Trendfortschreibung ab 2026",
+      "title": "Prognose bis 2029",
       "type": "line",
       "dataKey": "neuzulassungen_ev",
       "yLabel": "Neuzulassungen",
